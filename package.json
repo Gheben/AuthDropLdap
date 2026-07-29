@@ -26,7 +26,7 @@
     "jsonwebtoken": "^9.0.3",
     "ldapts": "^8.0.35",
     "pg": "^8.16.3",
-    "sqlite3": "^5.1.7",
+    "sqlite3": "^6.0.1",
     "ua-parser-js": "^1.0.37",
     "unique-names-generator": "^4.3.0",
     "ws": "^8.16.0"
